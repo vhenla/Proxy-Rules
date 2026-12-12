@@ -1,10 +1,10 @@
 #!name = 115 联通节点优选
-#!desc = Test 2: 单 IP + use-in-proxy=true
+#!desc = 将 115 视频 CDN 映射到北京联通 oss-enet 节点（DIRECT 与代理均生效）
 #!author = vhenla
 #!tag = 115
 #!homepage = https://github.com/vhenla/Proxy-Rules/blob/main/Loon/Plugins/115UnicomHost.plugin
 #!icon = https://115.com/favicon.ico
-#!date = 2026-12-12 07:14
+#!date = 2026-12-12 07:16
 
 [Host]
 cdnfhnfile.115cdn.net = 211.154.222.146,use-in-proxy=true
