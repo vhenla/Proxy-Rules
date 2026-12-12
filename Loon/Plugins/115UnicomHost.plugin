@@ -1,13 +1,13 @@
 #!name = 115 联通节点优选
-#!desc = 将 115 视频 CDN 映射到北京联通 oss-enet 节点（DIRECT 与代理均生效）
+#!desc = 将 115 视频 CDN 映射到上海联通 oss-enet 节点（DIRECT 与代理均生效）
 #!author = vhenla
 #!tag = 115
 #!homepage = https://github.com/vhenla/Proxy-Rules/blob/main/Loon/Plugins/115UnicomHost.plugin
 #!icon = https://115.com/favicon.ico
-#!date = 2026-12-12 07:16
+#!date = 2026-12-12 07:34
 
 [Host]
-cdnfhnfile.115cdn.net = 211.154.222.146,use-in-proxy=true
-cdnfhnfile.115.com = 211.154.222.146,use-in-proxy=true
-cpats01.115cdn.net = 211.154.222.146,use-in-proxy=true
-cpats01.115.com = 211.154.222.146,use-in-proxy=true
+cdnfhnfile.115cdn.net = 112.64.217.143,use-in-proxy=true
+cdnfhnfile.115.com = 112.64.217.143,use-in-proxy=true
+cpats01.115cdn.net = 112.64.217.143,use-in-proxy=true
+cpats01.115.com = 112.64.217.143,use-in-proxy=true
